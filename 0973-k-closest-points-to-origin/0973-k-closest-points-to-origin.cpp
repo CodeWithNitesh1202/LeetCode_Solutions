@@ -1,19 +1,15 @@
 class Solution {
 public:
-    typedef pair<int, vector<int>> piv;
-    vector<vector<int>> kClosest(vector<vector<int>>& arr, int k) {
-        priority_queue<piv> pq; 
-        for (vector<int> v : arr) {
-            int x = v[0], y = v[1];
-            int dis = x*x + y*y;
-            pq.push({dis, v});
-            if (pq.size() > k) pq.pop();
-        }
+    vector<vector<int>> kClosest(vector<vector<int>>& points, int k) {
+        sort(points.begin(), points.end(), 
+            [](vector<int>& a,vector<int>& b) {
+                return (a[0] * a[0] + a[1] * a[1]) < (b[0] * b[0] + b[1] * b[1]);
+            }
+        );
+
         vector<vector<int>> ans;
-        while (pq.size() > 0) {
-            vector<int> v = pq.top().second;
-            ans.push_back(v);
-            pq.pop();
+        for (int i = 0; i < k; i++) {
+            ans.push_back(points[i]);
         }
         return ans;
     }
