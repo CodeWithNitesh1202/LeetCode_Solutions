@@ -1,15 +1,17 @@
 class Solution {
 public:
     int findMinArrowShots(vector<vector<int>>& points) {
-        sort(points.begin(),points.end());
-        vector<vector<int>> arr;
-        arr.push_back(points[0]);
-        for(int i=1;i<points.size();i++){
-            if(points[i][0]<=arr.back()[1]){
-                if(arr.back()[1] > points[i][1]) arr.back() = points[i];
+        sort(points.begin(), points.end());
+        int last = points[0][1];
+        int cnt = 1;
+        for (int i = 1; i < points.size(); i++) {
+            if (points[i][0] > last) {
+                last = points[i][1];
+                cnt++;
+            } else {
+                last = min(last, points[i][1]);
             }
-            else arr.push_back(points[i]);
         }
-        return arr.size();
+        return cnt;
     }
 };
