@@ -2,15 +2,11 @@ class Solution {
 public:
     vector<int> findDuplicates(vector<int>& nums) {
         int n = nums.size();
-        int i = 0;
-        vector<int >ans;
-        while(i<n){
-            int correctIdx = nums[i]-1;
-            if(correctIdx==i or nums[i]==nums[correctIdx]) i++;
-            else swap(nums[i],nums[correctIdx]);
-        }
-        for(int i=0;i<n;i++){
-            if(nums[i]!=i+1) ans.push_back(nums[i]);
+        vector<int> ans;
+        for(int i = 0; i < n; i++){   
+            int index = abs(nums[i]) - 1;
+            if(nums[index] < 0) ans.push_back(index + 1);
+            nums[index] = -nums[index];
         }
         return ans;
     }
