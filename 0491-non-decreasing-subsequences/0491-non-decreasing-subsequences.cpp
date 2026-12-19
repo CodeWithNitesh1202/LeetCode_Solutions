@@ -1,19 +1,21 @@
 class Solution {
 public:
-    void solve(int idx, vector<int>& nums, vector<int>& v, vector<vector<int>>& ans) {
-        if (idx == nums.size()) {
-            if (v.size() >= 2) {
-                ans.push_back(v);
+    void solve(int start, vector<int>& nums, vector<int>& v, vector<vector<int>>& ans) {
+        if (v.size() >= 2) {
+            ans.push_back(v);
+        }
+        unordered_set<int> used; 
+        for (int i = start; i < nums.size(); i++) {
+            if (!v.empty() && nums[i] < v.back()) {
+                continue;
             }
-            return;
-        }
-        if (v.empty() || nums[idx] >= v.back()) {
-            v.push_back(nums[idx]);
-            solve(idx + 1, nums, v, ans);
+            if (used.count(nums[i])) {
+                continue;
+            }
+            used.insert(nums[i]);
+            v.push_back(nums[i]);
+            solve(i + 1, nums, v, ans);
             v.pop_back();
-        }
-        if (v.empty() || nums[idx] != v.back()) {
-            solve(idx + 1, nums, v, ans);
         }
     }
     vector<vector<int>> findSubsequences(vector<int>& nums) {
