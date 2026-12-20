@@ -1,21 +1,12 @@
 class Solution {
 public:
     bool canConstruct(string ran, string mag) {
-        int x = mag.size() - ran.size();
-        int n = ran.size();
-        if(x<0) return false;
-        vector<int >freq(26);
-        for(int i=0;i<n;i++){
-            freq[mag[i]-'a']++;
-            freq[ran[i]-'a']--;
-        }
-        if(x>0){
-            for(int i=0;i<x;i++){
-                freq[mag[i+n]-'a']++;
-            }
-        }
-        for(int i=0;i<26;i++){
-            if(freq[i]<0) return false;
+        if(mag.size()<ran.size()) return false;
+        vector<int> freq(26);
+        for(char c:mag) freq[c-'a']++;
+        for(char c:ran){
+            freq[c-'a']--;
+            if(freq[c-'a']<0) return false;
         }
         return true;
     }
