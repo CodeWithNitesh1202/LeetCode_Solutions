@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0383-ransom-note) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0491-non-decreasing-subsequences](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0491-non-decreasing-subsequences) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0383-ransom-note) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0383-ransom-note) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [2182-construct-string-with-repeat-limit](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2182-construct-string-with-repeat-limit) |
 ## Divide and Conquer
