@@ -5,8 +5,8 @@ public:
         vector<int> freq(26);
         for(char c:mag) freq[c-'a']++;
         for(char c:ran){
+        if(freq[c-'a']==0) return false;
             freq[c-'a']--;
-            if(freq[c-'a']<0) return false;
         }
         return true;
     }
