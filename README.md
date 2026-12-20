@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0078-subsets) |
@@ -257,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
 | [0832-flipping-an-image](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
 | [0832-flipping-an-image](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
