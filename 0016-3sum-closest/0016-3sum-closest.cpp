@@ -23,8 +23,14 @@ public:
                 if(abs(sum-target)<abs(ans-target))
                     ans=sum;
                 if(sum==target) return target;
-                else if(sum>target) k--;
-                else j++;
+                else if(sum>target){
+                    k--;
+                    while(j<k && nums[k] == nums[k+1]) k--;
+                }
+                else{
+                    j++;
+                    while(j<k && nums[j] == nums[j-1]) j++; 
+                }
             }
         }
         return ans;
