@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0922-sort-array-by-parity-ii) |
+| [0923-3sum-with-multiplicity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0923-3sum-with-multiplicity) |
 | [0973-k-closest-points-to-origin](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1046-last-stone-weight](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1046-last-stone-weight) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0491-non-decreasing-subsequences](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0491-non-decreasing-subsequences) |
 | [0560-subarray-sum-equals-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0781-rabbits-in-forest](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0781-rabbits-in-forest) |
+| [0923-3sum-with-multiplicity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0923-3sum-with-multiplicity) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0922-sort-array-by-parity-ii) |
+| [0923-3sum-with-multiplicity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0923-3sum-with-multiplicity) |
 | [0973-k-closest-points-to-origin](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -116,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0383-ransom-note) |
+| [0923-3sum-with-multiplicity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0923-3sum-with-multiplicity) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
@@ -192,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0922-sort-array-by-parity-ii) |
+| [0923-3sum-with-multiplicity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0923-3sum-with-multiplicity) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Binary Search
