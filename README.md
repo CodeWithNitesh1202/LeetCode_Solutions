@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2094-finding-3-digit-even-numbers](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
+| [3248-snake-in-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/3248-snake-in-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0383-ransom-note) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [2182-construct-string-with-repeat-limit](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2182-construct-string-with-repeat-limit) |
+| [3248-snake-in-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/3248-snake-in-matrix) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
+| [3248-snake-in-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/3248-snake-in-matrix) |
 ## Matrix
 |  |
 | ------- |
