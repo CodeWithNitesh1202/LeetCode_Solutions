@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0056-merge-intervals) |
+| [0074-search-a-2d-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0090-subsets-ii) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0268-missing-number) |
 | [0658-find-k-closest-elements](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0658-find-k-closest-elements) |
@@ -288,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
+| [0074-search-a-2d-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0498-diagonal-traverse](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0498-diagonal-traverse) |
 | [0832-flipping-an-image](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
