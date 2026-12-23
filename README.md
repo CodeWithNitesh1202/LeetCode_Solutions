@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2094-finding-3-digit-even-numbers](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2210-count-hills-and-valleys-in-an-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [2951-find-the-peaks](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2951-find-the-peaks) |
 | [3248-snake-in-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/3248-snake-in-matrix) |
 ## Hash Table
