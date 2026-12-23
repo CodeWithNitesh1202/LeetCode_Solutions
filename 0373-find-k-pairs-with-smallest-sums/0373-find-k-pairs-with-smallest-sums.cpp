@@ -12,10 +12,10 @@ public:
             int i=idx.first,j=idx.second;
             ans.push_back({nums1[i],nums2[j]});
             k--;
-            if(i==0 && j<m-1){
+            if(j<m-1){
                 pq.push({nums1[i]+nums2[j+1],{i,j+1}});
             }
-            if(i<n-1){
+            if(j==0 && i<n-1){
                 pq.push({nums1[i+1]+nums2[j],{i+1,j}});
             }
         }
