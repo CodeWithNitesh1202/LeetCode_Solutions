@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1046-last-stone-weight](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1046-last-stone-weight) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1109-corporate-flight-bookings](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1109-corporate-flight-bookings) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0781-rabbits-in-forest](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0781-rabbits-in-forest) |
 | [0923-3sum-with-multiplicity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0923-3sum-with-multiplicity) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0560-subarray-sum-equals-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1109-corporate-flight-bookings](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1109-corporate-flight-bookings) |
 ## Tree
 |  |
@@ -324,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0498-diagonal-traverse) |
 | [0832-flipping-an-image](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 ## Ordered Set
 |  |
