@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0918-maximum-sum-circular-subarray](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0923-3sum-with-multiplicity) |
+| [0953-verifying-an-alien-dictionary](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [0973-k-closest-points-to-origin](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1046-last-stone-weight](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1046-last-stone-weight) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0781-rabbits-in-forest](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0781-rabbits-in-forest) |
 | [0923-3sum-with-multiplicity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0923-3sum-with-multiplicity) |
+| [0953-verifying-an-alien-dictionary](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0383-ransom-note) |
+| [0953-verifying-an-alien-dictionary](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [2182-construct-string-with-repeat-limit](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2182-construct-string-with-repeat-limit) |
 | [3248-snake-in-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/3248-snake-in-matrix) |
