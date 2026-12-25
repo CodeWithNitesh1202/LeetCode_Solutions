@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1046-last-stone-weight) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1109-corporate-flight-bookings](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1109-corporate-flight-bookings) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0658-find-k-closest-elements](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0658-find-k-closest-elements) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0786-k-th-smallest-prime-fraction) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Sliding Window
 |  |
 | ------- |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2536-increment-submatrices-by-one](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2536-increment-submatrices-by-one) |
 ## Ordered Set
