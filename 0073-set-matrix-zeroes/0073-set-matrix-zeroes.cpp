@@ -1,31 +1,25 @@
 class Solution {
 public:
-    void setZeroes(vector<vector<int>>& mat) {
-        int n = mat.size();
-        int m = mat[0].size();
-        vector<pair<int,int>>v;
-        for(int i=0;i<n;i++){
-            for(int j=0;j<m;j++){
-                if(!mat[i][j]) v.push_back({i,j});
+    void setZeroes(vector<vector<int>>& matrix) {
+        int m=matrix.size();
+        int n=matrix[0].size();
+        int col0=1;
+        for(int i=0;i<m;i++){
+            if(matrix[i][0]==0) col0=0;
+            for(int j=1;j<n;j++){
+                if(matrix[i][j]==0){
+                    matrix[i][0]=0;
+                    matrix[0][j]=0;
+                }
             }
         }
-        vector<bool > check1(n,false);
-        vector<bool > check2(m,false);
-        for(int i=0;i<v.size();i++){
-            int idx1 = v[i].first;
-            int idx2 = v[i].second;
-            if(!check1[idx1]){
-                for(int j=0;j<m;j++){
-                    mat[idx1][j] = 0;
+        for(int i=m-1;i>=0;i--){
+            for(int j=n-1;j>=1;j--){
+                if(matrix[i][0]==0 || matrix[0][j]==0){
+                    matrix[i][j]=0;
                 }
-                check1[idx1] = true;
             }
-            if(!check2[idx2]){
-                for(int j=0;j<n;j++){
-                    mat[j][idx2] = 0;
-                }
-                check2[idx2] = true;
-            }
+            if(col0==0) matrix[i][0]=0;
         }
     }
 };
