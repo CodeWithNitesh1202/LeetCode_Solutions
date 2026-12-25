@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2210-count-hills-and-valleys-in-an-array) |
+| [2536-increment-submatrices-by-one](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2536-increment-submatrices-by-one) |
 | [2951-find-the-peaks](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2951-find-the-peaks) |
 | [3248-snake-in-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/3248-snake-in-matrix) |
 ## Hash Table
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1109-corporate-flight-bookings](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1109-corporate-flight-bookings) |
+| [2536-increment-submatrices-by-one](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2536-increment-submatrices-by-one) |
 ## Tree
 |  |
 | ------- |
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0867-transpose-matrix) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
+| [2536-increment-submatrices-by-one](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2536-increment-submatrices-by-one) |
 ## Ordered Set
 |  |
 | ------- |
