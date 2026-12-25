@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0090-subsets-ii) |
+| [0118-pascals-triangle](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0118-pascals-triangle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0053-maximum-subarray) |
+| [0118-pascals-triangle](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0118-pascals-triangle) |
 | [0435-non-overlapping-intervals](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Backtracking
