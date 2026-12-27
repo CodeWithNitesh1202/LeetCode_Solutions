@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0459-repeated-substring-pattern](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0459-repeated-substring-pattern) |
 | [0541-reverse-string-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0541-reverse-string-ii) |
 | [0647-palindromic-substrings](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0680-valid-palindrome-ii) |
@@ -408,4 +409,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0005-longest-palindromic-substring) |
+## String Matching
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0459-repeated-substring-pattern) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
