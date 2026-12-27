@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2182-construct-string-with-repeat-limit](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2182-construct-string-with-repeat-limit) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2182-construct-string-with-repeat-limit](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2182-construct-string-with-repeat-limit) |
 ## Prefix Sum
 |  |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0937-reorder-data-in-log-files](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0937-reorder-data-in-log-files) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2182-construct-string-with-repeat-limit](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2182-construct-string-with-repeat-limit) |
 | [2810-faulty-keyboard](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2810-faulty-keyboard) |
 | [3248-snake-in-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/3248-snake-in-matrix) |
@@ -283,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0658-find-k-closest-elements](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0658-find-k-closest-elements) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Geometry
 |  |
 | ------- |
