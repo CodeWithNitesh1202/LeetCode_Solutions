@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0383-ransom-note) |
 | [0541-reverse-string-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0541-reverse-string-ii) |
+| [0647-palindromic-substrings](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0937-reorder-data-in-log-files](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0937-reorder-data-in-log-files) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0953-verifying-an-alien-dictionary) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0541-reverse-string-ii) |
+| [0647-palindromic-substrings](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0647-palindromic-substrings) |
 | [0658-find-k-closest-elements](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0658-find-k-closest-elements) |
 | [0680-valid-palindrome-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0786-k-th-smallest-prime-fraction) |
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0435-non-overlapping-intervals](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0435-non-overlapping-intervals) |
+| [0647-palindromic-substrings](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Backtracking
 |  |
