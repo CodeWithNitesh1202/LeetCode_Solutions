@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0383-ransom-note) |
+| [0392-is-subsequence](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0541-reverse-string-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0541-reverse-string-ii) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0189-rotate-array) |
 | [0295-find-median-from-data-stream](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0541-reverse-string-ii) |
 | [0647-palindromic-substrings](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0647-palindromic-substrings) |
 | [0658-find-k-closest-elements](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0658-find-k-closest-elements) |
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0119-pascals-triangle-ii) |
+| [0392-is-subsequence](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0647-palindromic-substrings](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0918-maximum-sum-circular-subarray) |
