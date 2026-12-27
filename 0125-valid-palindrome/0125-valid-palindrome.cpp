@@ -1,14 +1,20 @@
 class Solution {
 public:
     bool isPalindrome(string s) {
-        string str = "";
-        for(char c: s){
-           if((c<='z' && c>= 'a') || (c<='9' && c>='0')) str += c;
-           else if(c<='Z' && c>='A') str += char(c+32);
-           else continue;
+        int l=0,r=s.size()-1;
+        while(l<r){
+            if(!isalnum(s[l])){
+                l++;
+                continue;
+            }
+            if(!isalnum(s[r])){
+                r--;
+                continue;
+            }
+            if(tolower(s[l])!=tolower(s[r])) return false;
+            l++;
+            r--;
         }
-        string str1 = str;
-        reverse(str1.begin(),str1.end());
-        return str==str1;       
+        return true;
     }
 };
