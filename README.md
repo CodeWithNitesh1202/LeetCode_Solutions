@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1046-last-stone-weight) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1109-corporate-flight-bookings](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1109-corporate-flight-bookings) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1329-sort-the-matrix-diagonally) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0923-3sum-with-multiplicity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0923-3sum-with-multiplicity) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0923-3sum-with-multiplicity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0923-3sum-with-multiplicity) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
@@ -212,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0937-reorder-data-in-log-files](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0937-reorder-data-in-log-files) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0953-verifying-an-alien-dictionary) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2182-construct-string-with-repeat-limit](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2182-construct-string-with-repeat-limit) |
