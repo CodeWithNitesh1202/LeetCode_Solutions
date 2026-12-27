@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1329-sort-the-matrix-diagonally](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1329-sort-the-matrix-diagonally) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 ## Enumeration
 |  |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0923-3sum-with-multiplicity) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Binary Search
@@ -314,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0781-rabbits-in-forest) |
 | [0881-boats-to-save-people](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/0881-boats-to-save-people) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2182-construct-string-with-repeat-limit](https://github.com/Nitesh69s/LeetCode_Solutions/tree/master/2182-construct-string-with-repeat-limit) |
 ## Timsort
 |  |
